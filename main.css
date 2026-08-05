@@ -1,0 +1,29 @@
+.page-section {
+    text-align: center;
+    font-size: 30px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+    flex-wrap: wrap; 
+    margin-top: 40px;
+}
+
+.service-col {
+    width: 220px; 
+    text-align: center;
+}
+
+.service-col h3 {
+    font-size: 18px;
+    color: #222222;
+    margin: 15px 0 10px 0;
+}
+
+.service-col p {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.4;
+}
